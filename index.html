@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Management Meeting Assessment Framework</title>
+<style>
+:root{--bg:#0d1117;--surface:#161b22;--border:#30363d;--text:#c9d1d9;--muted:#8b949e;--heading:#f0f6fc;--accent:#58a6ff;--green:#3fb950;--green-bg:#1a3a2a;--red:#f85149;--red-bg:#3a1a1a;--yellow:#d29922;--yellow-bg:#3a3a1a;--blue-bg:#1a2a3a;--orange:#db6d28;--code-bg:#21262d}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;font-size:15px}
+.wrap{max-width:920px;margin:0 auto;padding:2rem 1.5rem 4rem}
+h1{font-size:2rem;color:var(--heading);margin-bottom:.25rem}
+h1+p{color:var(--muted);font-size:1.05rem;margin-bottom:2rem}
+h2{font-size:1.35rem;color:var(--heading);margin:2.5rem 0 .7rem;padding-bottom:.35rem;border-bottom:1px solid var(--border)}
+h3{font-size:1.05rem;color:var(--accent);margin:1.4rem 0 .4rem}
+h4{font-size:.95rem;color:var(--heading);margin:1rem 0 .3rem}
+p{margin-bottom:.5rem}
+ul,ol{padding-left:1.4rem;margin-bottom:.8rem}
+li{margin-bottom:.25rem}
+table{width:100%;border-collapse:collapse;margin:.8rem 0;font-size:.88rem}
+th{background:var(--surface);color:var(--heading);text-align:left;padding:.5rem .6rem;border:1px solid var(--border);font-weight:600}
+td{padding:.5rem .6rem;border:1px solid var(--border);vertical-align:top}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.1rem 1.4rem;margin:.8rem 0}
+.score-badge{display:inline-block;padding:.15rem .5rem;border-radius:4px;font-size:.8rem;font-weight:600}
+.s-high{background:var(--green-bg);color:var(--green);border:1px solid var(--green)}
+.s-mod{background:var(--yellow-bg);color:var(--yellow);border:1px solid var(--yellow)}
+.s-low{background:var(--red-bg);color:var(--red);border:1px solid var(--red)}
+.s-crit{background:#3a0a0a;color:#ff6b6b;border:1px solid #ff6b6b}
+.tag{display:inline-block;background:var(--code-bg);border:1px solid var(--border);border-radius:4px;padding:.1rem .45rem;font-size:.75rem;color:var(--accent);margin-right:.2rem}
+.toc{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1rem 1.4rem;margin:1.5rem 0}
+.toc h3{margin-top:0;color:var(--heading)}
+.toc ol{margin-bottom:0}
+.toc li{padding:.15rem 0;font-size:.9rem}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.check{background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:.5rem .7rem;font-size:.86rem;display:flex;gap:.4rem;align-items:baseline}
+.check::before{content:"\2610";font-size:1rem;color:var(--accent);flex-shrink:0}
+.rec-box{background:var(--green-bg);border:2px solid var(--green);border-radius:8px;padding:1rem 1.4rem;margin:1rem 0}
+.rec-box h4{color:var(--green);margin-top:0}
+.caution-box{background:var(--yellow-bg);border:2px solid var(--yellow);border-radius:8px;padding:1rem 1.4rem;margin:1rem 0}
+.caution-box h4{color:var(--yellow);margin-top:0}
+.red-box{background:var(--red-bg);border:1px solid var(--red);border-radius:6px;padding:.6rem .8rem;margin:.3rem 0;font-size:.88rem}
+@media(max-width:700px){.grid2{grid-template-columns:1fr}table{font-size:.8rem}}
+footer{text-align:center;margin-top:3rem;color:var(--muted);font-size:.8rem}
+footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Management Meeting Assessment Framework</h1>
+<p>Converting management meeting notes into a structured diligence recommendation for lower-middle-market PE. Generic, anonymized, reusable across sectors.</p>
+
+<div class="toc">
+<h3>Contents</h3>
+<ol>
+<li><a href="#sections">Assessment Sections</a></li>
+<li><a href="#rubric">Scoring Rubric</a></li>
+<li><a href="#template">Meeting-Note Capture Template</a></li>
+<li><a href="#tracker">Red-Flag &amp; Follow-Up Tracker</a></li>
+<li><a href="#example">Worked Example — Project Horizon</a></li>
+<li><a href="#validator">Validator Instructions</a></li>
+</ol>
+</div>
+
+<!-- ═════════════════════════════════════════════ -->
+<h2 id="sections">1. Assessment Sections</h2>
+<p>Every management meeting assessment must cover these seven domains. Each domain targets a distinct dimension of management quality and deal risk.</p>
+
+<!-- 1A -->
+<h3>1A. Leadership Quality &amp; Credibility</h3>
+<div class="card">
+<p><strong>What to evaluate:</strong> Does the management team inspire confidence? Are answers direct, specific, and consistent — or evasive, rehearsed, and contradictory?</p>
+<h4>Key Questions</h4>
+<ul>
+<li>How did the CEO/founder articulate the company's origin, evolution, and current positioning?</li>
+<li>Were answers to follow-up questions consistent with initial responses?</li>
+<li>Did management acknowledge weaknesses or risks proactively, or only when pressed?</li>
+<li>How does the team describe past failures or setbacks? Do they take ownership?</li>
+<li>What is the track record of promises vs. delivery (compare to prior materials if available)?</li>
+</ul>
+<h4>Signals of Strength</h4>
+<ul>
+<li>Specific, quantified answers with supporting data</li>
+<li>Proactive disclosure of risks or challenges</li>
+<li>Consistent narrative across multiple interviewees</li>
+<li>Clear accountability for past misses</li>
+</ul>
+<h4>Red Flags</h4>
+<ul>
+<li>Evasive or overly polished responses to direct questions</li>
+<li>Contradictions between CEO and other team members</li>
+<li>Inability to describe failures or lessons learned</li>
+<li>Over-reliance on the banker or advisor to answer questions</li>
+</ul>
+</div>
+
+<!-- 1B -->
+<h3>1B. Strategic Clarity</h3>
+<div class="card">
+<p><strong>What to evaluate:</strong> Can management articulate a clear, defensible strategy — and do they understand their competitive moat?</p>
+<h4>Key Questions</h4>
+<ul>
+<li>What is the company's core competitive advantage, and how sustainable is it?</li>
+<li>How does management define the addressable market? Is the sizing credible?</li>
+<li>What are the top 3 strategic priorities for the next 2-3 years?</li>
+<li>How does the company win deals vs. competitors? What do they lose on?</li>
+<li>What would a new entrant need to replicate this business?</li>
+</ul>
+<h4>Signals of Strength</h4>
+<ul>
+<li>Specific, named competitors with differentiation articulated</li>
+<li>Market sizing grounded in bottom-up data, not top-down TAM hand-waving</li>
+<li>Strategic priorities are specific and measurable</li>
+</ul>
+<h4>Red Flags</h4>
+<ul>
+<li>"We don't really have competitors" or inability to name any</li>
+<li>Vague strategy ("we just provide great service")</li>
+<li>Market sizing based entirely on third-party reports with no company-specific validation</li>
+</ul>
+</div>
+
+<!-- 1C -->
+<h3>1C. Sales &amp; Customer Understanding</h3>
+<div class="card">
+<p><strong>What to evaluate:</strong> Does management deeply understand their customer base, sales process, and revenue drivers?</p>
+<h4>Key Questions</h4>
+<ul>
+<li>Walk through the sales cycle from lead to close — what are the typical stages and timelines?</li>
+<li>What is the customer retention rate? How is it measured?</li>
+<li>Who are the top 5 customers? What % of revenue? Any concentration risk?</li>
+<li>How does pricing work? Who sets it? When was it last raised?</li>
+<li>What does the current pipeline look like? What's the conversion rate?</li>
+</ul>
+<h4>Signals of Strength</h4>
+<ul>
+<li>Detailed knowledge of customer cohort behavior and retention metrics</li>
+<li>Ability to explain why customers leave when they do</li>
+<li>Pricing power evidence (successful recent increases without churn)</li>
+</ul>
+<h4>Red Flags</h4>
+<ul>
+<li>Cannot name retention rate or defines it inconsistently</li>
+<li>Top customer concentration &gt;25% with no long-term contract</li>
+<li>No formal pipeline tracking or conversion measurement</li>
+</ul>
+</div>
+
+<!-- 1D -->
+<h3>1D. Operational Command</h3>
+<div class="card">
+<p><strong>What to evaluate:</strong> Does management demonstrate control over day-to-day operations, supply chain, capacity, and quality?</p>
+<h4>Key Questions</h4>
+<ul>
+<li>What does a typical day/week look like for the operations team?</li>
+<li>What are the key operational bottlenecks or constraints?</li>
+<li>How is quality measured and maintained? What are the failure/defect rates?</li>
+<li>What is current capacity utilization? What would it take to expand?</li>
+<li>Describe the supply chain — who are the critical suppliers? Any single-source risk?</li>
+</ul>
+<h4>Signals of Strength</h4>
+<ul>
+<li>Specific KPIs cited from memory (utilization, defect rate, on-time delivery)</li>
+<li>Proactive identification of bottlenecks with plans to address</li>
+<li>Multi-source supply chain or long-term supplier agreements</li>
+</ul>
+<h4>Red Flags</h4>
+<ul>
+<li>Cannot cite operational KPIs without looking them up</li>
+<li>Single-source supplier &gt;30% of COGS with no contract</li>
+<li>No quality measurement system or customer complaint tracking</li>
+</ul>
+</div>
+
+<!-- 1E -->
+<h3>1E. Finance &amp; KPI Command</h3>
+<div class="card">
+<p><strong>What to evaluate:</strong> Does management (especially the CFO) demonstrate command of the numbers — not just awareness?</p>
+<h4>Key Questions</h4>
+<ul>
+<li>Walk through the EBITDA bridge from last year to this year — what drove the change?</li>
+<li>What are the 3-5 KPIs the leadership team tracks weekly or monthly?</li>
+<li>How does the company forecast? What has been the accuracy of past forecasts?</li>
+<li>What are the key drivers of working capital? How seasonal is the business?</li>
+<li>Where is there margin expansion opportunity? What's the path to get there?</li>
+</ul>
+<h4>Signals of Strength</h4>
+<ul>
+<li>CFO can walk through EBITDA bridge without notes</li>
+<li>Forecast accuracy within 5-10% historically</li>
+<li>Clear articulation of margin expansion levers with quantified impact</li>
+</ul>
+<h4>Red Flags</h4>
+<ul>
+<li>CFO defers all financial questions to the banker</li>
+<li>Cannot explain EBITDA adjustments or add-backs</li>
+<li>No KPI dashboard or regular financial review cadence</li>
+<li>Forecast history shows consistent over-projection</li>
+</ul>
+</div>
+
+<!-- 1F -->
+<h3>1F. Org Depth &amp; Key-Person Risk</h3>
+<div class="card">
+<p><strong>What to evaluate:</strong> Is the organization deeper than the founder/CEO? Could it run without any single individual?</p>
+<h4>Key Questions</h4>
+<ul>
+<li>Who are the next 3-5 leaders below the CEO? What is their tenure and capability?</li>
+<li>Is there a formal succession plan for the CEO and other key roles?</li>
+<li>What is the employee turnover rate? How does it compare to industry?</li>
+<li>Who holds the critical customer relationships — the company or specific individuals?</li>
+<li>What would happen to the business if the CEO were unavailable for 6 months?</li>
+</ul>
+<h4>Signals of Strength</h4>
+<ul>
+<li>Named bench of 3+ capable leaders with defined roles and authority</li>
+<li>Key customer relationships held at the institutional level, not individual</li>
+<li>Turnover at or below industry average</li>
+</ul>
+<h4>Red Flags</h4>
+<ul>
+<li>Founder is the sole holder of all key customer and supplier relationships</li>
+<li>No succession plan discussed or considered</li>
+<li>Turnover &gt;20% with no retention strategy</li>
+<li>"Nobody else could do what I do" from the CEO</li>
+</ul>
+</div>
+
+<!-- 1G -->
+<h3>1G. Ownership &amp; Transition Readiness</h3>
+<div class="card">
+<p><strong>What to evaluate:</strong> Is the seller genuinely prepared for a transition? Are motivations aligned with a successful post-close outcome?</p>
+<h4>Key Questions</h4>
+<ul>
+<li>Why are you selling? Why now?</li>
+<li>What does your ideal transaction structure look like?</li>
+<li>Are you willing to stay post-close? In what capacity and for how long?</li>
+<li>How have you communicated the process to employees?</li>
+<li>What would make you walk away from a deal?</li>
+</ul>
+<h4>Signals of Strength</h4>
+<ul>
+<li>Clear, consistent rationale for selling (retirement, growth capital, partner out)</li>
+<li>Willingness to roll equity and stay for 1-2 year transition</li>
+<li>Thoughtful employee communication plan</li>
+</ul>
+<h4>Red Flags</h4>
+<ul>
+<li>Seller motivation is unclear, shifting, or defensive</li>
+<li>Unwilling to roll any equity or stay post-close</li>
+<li>Employees unaware of process; risk of disruption at announcement</li>
+<li>Seller has been "exploring options" for 2+ years without closing</li>
+</ul>
+</div>
+
+<!-- ═════════════════════════════════════════════ -->
+<h2 id="rubric">2. Scoring Rubric</h2>
+<p>Apply these four scoring dimensions to each assessment section. Scores are assigned after the meeting based on the evaluator's notes and observations.</p>
+
+<h3>2A. Confidence Level (per section)</h3>
+<p>Rate your confidence in management's capability for each of the 7 assessment domains.</p>
+<table>
+<tr><th>Score</th><th>Label</th><th>Definition</th><th>Indicator</th></tr>
+<tr><td><span class="score-badge s-high">5</span></td><td>Very High</td><td>Management demonstrated exceptional command; answers were specific, quantified, and consistent</td><td>Could present this section to IC with no follow-up needed</td></tr>
+<tr><td><span class="score-badge s-high">4</span></td><td>High</td><td>Strong performance with minor gaps; answers were substantive with few generalities</td><td>1-2 follow-up items for clarification, not concern</td></tr>
+<tr><td><span class="score-badge s-mod">3</span></td><td>Moderate</td><td>Adequate but uneven; some answers were strong, others were vague or incomplete</td><td>3+ follow-up items needed; some concern about depth</td></tr>
+<tr><td><span class="score-badge s-low">2</span></td><td>Low</td><td>Significant gaps; answers were frequently vague, contradictory, or deflected</td><td>Major follow-up required; raises diligence risk</td></tr>
+<tr><td><span class="score-badge s-crit">1</span></td><td>Very Low</td><td>Management could not credibly address this domain; fundamental concerns</td><td>Potential deal-breaker; escalate to IC before proceeding</td></tr>
+</table>
+
+<h3>2B. Red-Flag Severity</h3>
+<table>
+<tr><th>Severity</th><th>Definition</th><th>Required Action</th></tr>
+<tr><td><span class="score-badge s-crit">Critical</span></td><td>Issue could be a deal-breaker; threatens investment thesis or indicates potential fraud/misrepresentation</td><td>Immediate IC escalation; halt process until resolved</td></tr>
+<tr><td><span class="score-badge s-low">High</span></td><td>Material concern that requires resolution before IC recommendation can be made</td><td>Add to follow-up tracker with pre-IC deadline</td></tr>
+<tr><td><span class="score-badge s-mod">Medium</span></td><td>Notable concern that should be investigated in diligence but does not block IC process</td><td>Add to diligence workstream; flag in IC memo</td></tr>
+<tr><td><span class="score-badge s-high">Low</span></td><td>Minor observation; no material impact but worth noting</td><td>Document in notes; no follow-up required</td></tr>
+</table>
+
+<h3>2C. Follow-Up Urgency</h3>
+<table>
+<tr><th>Urgency</th><th>Definition</th><th>Timeline</th></tr>
+<tr><td><span class="score-badge s-crit">Immediate</span></td><td>Must resolve before advancing to next process stage</td><td>Within 48 hours</td></tr>
+<tr><td><span class="score-badge s-low">Pre-IC</span></td><td>Must resolve before investment committee presentation</td><td>Within 1-2 weeks</td></tr>
+<tr><td><span class="score-badge s-mod">Pre-LOI</span></td><td>Must resolve before submitting letter of intent</td><td>Within 3-4 weeks</td></tr>
+<tr><td><span class="score-badge s-high">Diligence</span></td><td>Can be resolved during confirmatory diligence</td><td>During DD workstreams</td></tr>
+</table>
+
+<h3>2D. Overall Recommendation Logic</h3>
+<div class="card">
+<p>The overall recommendation is derived from the section scores and red-flag inventory:</p>
+<table>
+<tr><th>Recommendation</th><th>Trigger</th></tr>
+<tr><td><strong>Advance to IC</strong></td><td>Average confidence score &ge;3.5 across all 7 sections AND zero Critical red flags AND all High red flags have resolution paths</td></tr>
+<tr><td><strong>Advance with Conditions</strong></td><td>Average confidence score &ge;2.5 AND no more than 1 Critical red flag with a defined resolution path AND High red flags have assigned owners</td></tr>
+<tr><td><strong>Do Not Advance</strong></td><td>Average confidence score &lt;2.5 OR 2+ Critical red flags OR any unresolvable Critical red flag</td></tr>
+</table>
+<p><strong>Formula:</strong> <code>Average Score = SUM(Section Scores) / 7</code>. The recommendation is determined by the average score threshold AND the red-flag conditions — both must be satisfied. A single Critical red flag with no resolution path overrides a high average score.</p>
+</div>
+
+<!-- ═════════════════════════════════════════════ -->
+<h2 id="template">3. Meeting-Note Capture Template</h2>
+<p>Use this template during or immediately after the management meeting. One row per substantive exchange.</p>
+
+<table>
+<tr>
+<th style="width:10%">Section</th>
+<th style="width:18%">Question Asked</th>
+<th style="width:22%">Management Answer</th>
+<th style="width:20%">Evaluator Observation</th>
+<th style="width:10%">Evidence Strength</th>
+<th style="width:20%">Required Follow-Up</th>
+</tr>
+<tr>
+<td><em>[1A-1G]</em></td>
+<td><em>Exact question posed to management</em></td>
+<td><em>Paraphrased or quoted response</em></td>
+<td><em>Evaluator's real-time assessment: tone, specificity, consistency, body language</em></td>
+<td><em>Strong / Moderate / Weak / None</em></td>
+<td><em>Specific follow-up item or "None"</em></td>
+</tr>
+</table>
+
+<h4>Evidence Strength Definitions</h4>
+<table>
+<tr><th>Rating</th><th>Definition</th></tr>
+<tr><td><span class="score-badge s-high">Strong</span></td><td>Answer was specific, quantified, and supported by data or documentation referenced in real-time</td></tr>
+<tr><td><span class="score-badge s-mod">Moderate</span></td><td>Answer was directionally clear but lacked specific data; plausible but unverified</td></tr>
+<tr><td><span class="score-badge s-low">Weak</span></td><td>Answer was vague, generic, or inconsistent with other information; requires independent verification</td></tr>
+<tr><td><span class="score-badge s-crit">None</span></td><td>Question was deflected, unanswered, or redirected to advisor; no substantive information obtained</td></tr>
+</table>
+
+<!-- ═════════════════════════════════════════════ -->
+<h2 id="tracker">4. Red-Flag &amp; Follow-Up Tracker</h2>
+<p>Log every red flag and follow-up item identified during the meeting. Track through resolution.</p>
+
+<table>
+<tr>
+<th>ID</th><th>Issue Description</th><th>Category</th><th>Severity</th><th>Follow-Up Urgency</th><th>Owner</th><th>Deadline</th><th>Resolution Status</th>
+</tr>
+<tr>
+<td><em>RF-001</em></td>
+<td><em>Description of the concern</em></td>
+<td><em>[1A-1G section]</em></td>
+<td><em>Critical / High / Medium / Low</em></td>
+<td><em>Immediate / Pre-IC / Pre-LOI / Diligence</em></td>
+<td><em>Team member name or role</em></td>
+<td><em>Date</em></td>
+<td><em>Open / In Progress / Resolved / Escalated</em></td>
+</tr>
+</table>
+
+<h4>Status Definitions</h4>
+<ul>
+<li><strong>Open</strong> — Identified but no action taken yet</li>
+<li><strong>In Progress</strong> — Follow-up initiated; awaiting response or data</li>
+<li><strong>Resolved</strong> — Satisfactory resolution obtained; documented in notes</li>
+<li><strong>Escalated</strong> — Elevated to IC or senior team due to severity or inability to resolve</li>
+</ul>
+
+<!-- ═════════════════════════════════════════════ -->
+<h2 id="example">5. Worked Example — Project Horizon</h2>
+<p><em>All names, figures, and details are anonymized. "Project Horizon" is a hypothetical lower-middle-market industrial services company with ~$35M revenue and ~$7M EBITDA.</em></p>
+
+<h3>5A. Meeting Notes (Selected Entries)</h3>
+<table>
+<tr><th>Section</th><th>Question Asked</th><th>Management Answer</th><th>Evaluator Observation</th><th>Evidence</th><th>Follow-Up</th></tr>
+<tr>
+<td>1A</td>
+<td>How did you build this business from the early days?</td>
+<td>CEO provided a detailed 15-year narrative from founding through three distinct growth phases, citing specific milestones with dates and revenue markers</td>
+<td>Highly credible; spoke without notes; timeline was internally consistent</td>
+<td><span class="score-badge s-high">Strong</span></td>
+<td>None</td>
+</tr>
+<tr>
+<td>1C</td>
+<td>What is your customer retention rate?</td>
+<td>VP Sales stated "very high, probably 90%+" but could not provide exact figures or define the measurement methodology</td>
+<td>Vague; no formal tracking. Contrast with CEO's claim of "almost no churn." Need data.</td>
+<td><span class="score-badge s-low">Weak</span></td>
+<td>Request formal retention analysis with cohort data for last 3 years</td>
+</tr>
+<tr>
+<td>1C</td>
+<td>Who are your top 5 customers and what % of revenue?</td>
+<td>CEO named top 3 immediately (Customer A ~28%, Customer B ~14%, Customer C ~11%). Could not name #4 or #5 without checking.</td>
+<td>Customer A concentration is concerning. No LT contract mentioned. Need to verify.</td>
+<td><span class="score-badge s-mod">Moderate</span></td>
+<td>Request customer revenue stratification and contract terms for top 10</td>
+</tr>
+<tr>
+<td>1D</td>
+<td>Describe your supply chain — any single-source risk?</td>
+<td>COO confirmed primary raw material comes from one supplier (~40% of COGS). "We've been with them 12 years, never had an issue."</td>
+<td>Single-source risk is material. Length of relationship is not a substitute for contractual protection.</td>
+<td><span class="score-badge s-low">Weak</span></td>
+<td>Request supplier contract terms; identify alternative suppliers</td>
+</tr>
+<tr>
+<td>1E</td>
+<td>Walk me through the EBITDA bridge from FY1 to FY2.</td>
+<td>CFO provided a clear bridge: +$1.2M from pricing, +$0.6M from volume, -$0.4M from input cost inflation, -$0.3M from new hires = net +$1.1M YoY</td>
+<td>Strong command. Numbers added up in real time. Consistent with CIM.</td>
+<td><span class="score-badge s-high">Strong</span></td>
+<td>None — verify in QofE</td>
+</tr>
+<tr>
+<td>1F</td>
+<td>What would happen if you were unavailable for 6 months?</td>
+<td>CEO paused, then said "it would be tough — I'm involved in everything." Named COO and CFO but acknowledged neither has full P&amp;L authority.</td>
+<td>Honest but concerning. Classic founder-dependent business. COO and CFO are competent but untested as standalone leaders.</td>
+<td><span class="score-badge s-mod">Moderate</span></td>
+<td>Assess COO/CFO readiness independently; discuss retention/succession pre-LOI</td>
+</tr>
+<tr>
+<td>1G</td>
+<td>Why are you selling now?</td>
+<td>CEO: "I'm 62, my partner wants out, and we need growth capital to pursue two acquisitions we've identified. I want to roll 30% and stay for 2 years."</td>
+<td>Credible and aligned. Multiple motivations that reinforce each other. Equity roll and transition willingness are positive.</td>
+<td><span class="score-badge s-high">Strong</span></td>
+<td>Confirm partner buyout terms; validate acquisition targets</td>
+</tr>
+</table>
+
+<h3>5B. Section Scores</h3>
+<table>
+<tr><th>Section</th><th>Domain</th><th>Confidence Score</th><th>Key Factor</th></tr>
+<tr><td>1A</td><td>Leadership Quality & Credibility</td><td><span class="score-badge s-high">4</span></td><td>CEO is highly credible; minor inconsistency between CEO and VP Sales on churn</td></tr>
+<tr><td>1B</td><td>Strategic Clarity</td><td><span class="score-badge s-mod">3</span></td><td>Good competitive awareness; market sizing was top-down without company-specific validation</td></tr>
+<tr><td>1C</td><td>Sales & Customer Understanding</td><td><span class="score-badge s-low">2</span></td><td>Customer A concentration at ~28% with no LT contract; no formal retention tracking; weak pipeline data</td></tr>
+<tr><td>1D</td><td>Operational Command</td><td><span class="score-badge s-mod">3</span></td><td>COO demonstrated operational knowledge; single-source supplier risk is material</td></tr>
+<tr><td>1E</td><td>Finance & KPI Command</td><td><span class="score-badge s-high">4</span></td><td>CFO showed strong command; EBITDA bridge was clear and verifiable</td></tr>
+<tr><td>1F</td><td>Org Depth & Key-Person Risk</td><td><span class="score-badge s-low">2</span></td><td>Founder-dependent; no succession plan; COO/CFO untested at full P&L</td></tr>
+<tr><td>1G</td><td>Ownership & Transition Readiness</td><td><span class="score-badge s-high">4</span></td><td>Clear motivation; willing to roll equity and stay; partner buyout is straightforward</td></tr>
+</table>
+
+<div class="card">
+<p><strong>Average Confidence Score:</strong> <code>(4 + 3 + 2 + 3 + 4 + 2 + 4) / 7 = 3.14</code></p>
+<p><strong>Score Threshold:</strong> 3.14 &ge; 2.5 → Passes minimum threshold for "Advance with Conditions"</p>
+</div>
+
+<h3>5C. Red-Flag &amp; Follow-Up Tracker (Top 5)</h3>
+<table>
+<tr><th>ID</th><th>Issue</th><th>Category</th><th>Severity</th><th>Urgency</th><th>Owner</th><th>Deadline</th><th>Status</th></tr>
+<tr>
+<td>RF-001</td>
+<td>Customer A = ~28% of revenue with no long-term contract</td>
+<td>1C Sales</td>
+<td><span class="score-badge s-crit">Critical</span></td>
+<td>Pre-IC</td>
+<td>Deal Lead</td>
+<td>2025-03-15</td>
+<td>Open</td>
+</tr>
+<tr>
+<td>RF-002</td>
+<td>Single-source supplier at ~40% of COGS; no contract</td>
+<td>1D Ops</td>
+<td><span class="score-badge s-low">High</span></td>
+<td>Pre-IC</td>
+<td>Operating Partner</td>
+<td>2025-03-15</td>
+<td>Open</td>
+</tr>
+<tr>
+<td>RF-003</td>
+<td>Founder-dependent business; no succession plan; COO/CFO untested</td>
+<td>1F Org</td>
+<td><span class="score-badge s-low">High</span></td>
+<td>Pre-LOI</td>
+<td>Deal Lead</td>
+<td>2025-03-22</td>
+<td>Open</td>
+</tr>
+<tr>
+<td>RF-004</td>
+<td>No formal customer retention tracking; VP Sales could not provide metrics</td>
+<td>1C Sales</td>
+<td><span class="score-badge s-mod">Medium</span></td>
+<td>Pre-IC</td>
+<td>Associate</td>
+<td>2025-03-15</td>
+<td>Open</td>
+</tr>
+<tr>
+<td>RF-005</td>
+<td>Market sizing was top-down only; no bottom-up validation</td>
+<td>1B Strategy</td>
+<td><span class="score-badge s-mod">Medium</span></td>
+<td>Diligence</td>
+<td>Associate</td>
+<td>2025-04-01</td>
+<td>Open</td>
+</tr>
+</table>
+
+<h3>5D. Recommendation Summary</h3>
+<div class="caution-box">
+<h4>Recommendation: ADVANCE WITH CONDITIONS</h4>
+<p><strong>Average Confidence Score:</strong> 3.14 / 5.0 (passes &ge;2.5 threshold)</p>
+<p><strong>Critical Red Flags:</strong> 1 (RF-001: Customer A concentration — resolution path available via contract pursuit or escrow structure)</p>
+<p><strong>High Red Flags:</strong> 2 (RF-002 and RF-003 — both have assigned owners and defined resolution paths)</p>
+</div>
+
+<p><strong>Conditions for advancing to IC:</strong></p>
+<ol>
+<li>Obtain Customer A revenue history for 5 years and current contract status; pursue LOI or MSA pre-IC</li>
+<li>Verify supplier terms and identify at least one alternative supplier capable of 30%+ of volume</li>
+<li>Conduct independent assessment of COO and CFO readiness; draft retention and succession framework</li>
+<li>Request formal customer retention data (cohort analysis) for last 3 fiscal years</li>
+<li>Validate market sizing with bottom-up analysis using company's own customer/prospect data</li>
+</ol>
+
+<p><strong>Strengths to highlight in IC memo:</strong></p>
+<ul>
+<li>CEO is highly credible with 15-year track record; aligned on equity roll and transition</li>
+<li>CFO demonstrates strong financial command; EBITDA bridge is clean and verifiable</li>
+<li>Clear transaction motivation with willing seller and reasonable structure expectations</li>
+<li>Identified add-on acquisition targets suggest embedded growth opportunity</li>
+</ul>
+
+<!-- ═════════════════════════════════════════════ -->
+<h2 id="validator">6. Validator Instructions</h2>
+<p>Validators should inspect the completed assessment in this order. Estimated review time: 10-15 minutes.</p>
+
+<h3>6A. What Must Be Visible</h3>
+<div class="grid2">
+<div class="check">All 7 assessment sections are present and labeled (1A through 1G)</div>
+<div class="check">Meeting notes have entries for at least 5 of the 7 sections</div>
+<div class="check">Every meeting note row has all 6 fields populated (no blank cells)</div>
+<div class="check">Confidence scores are assigned for all 7 sections (integers 1-5)</div>
+<div class="check">Average confidence score is calculated correctly (sum / 7)</div>
+<div class="check">Red-flag tracker has at least 3 entries with all 8 fields populated</div>
+<div class="check">Recommendation is one of the 3 valid options (Advance / Advance with Conditions / Do Not Advance)</div>
+<div class="check">Recommendation logic matches the trigger conditions in Section 2D</div>
+</div>
+
+<h3>6B. How to Inspect Scoring</h3>
+<ol>
+<li><strong>Verify the average:</strong> Manually sum the 7 section scores and divide by 7. Confirm it matches the stated average.</li>
+<li><strong>Check threshold application:</strong> Compare the average to the recommendation thresholds (&ge;3.5 / &ge;2.5 / &lt;2.5). Confirm the recommendation matches.</li>
+<li><strong>Verify red-flag override:</strong> If any Critical red flag has no resolution path, the recommendation must be "Do Not Advance" regardless of the average score.</li>
+<li><strong>Cross-reference notes to scores:</strong> Pick 2 sections. Read the meeting notes and confirm the confidence score is defensible given the evidence strength ratings and evaluator observations.</li>
+<li><strong>Check follow-up alignment:</strong> Every "Weak" or "None" evidence strength rating in the meeting notes should have a corresponding entry in the red-flag tracker.</li>
+</ol>
+
+<h3>6C. What Makes the Artifact Reusable</h3>
+<div class="grid2">
+<div class="check">Assessment sections are generic — applicable to any LMM company, any sector</div>
+<div class="check">Scoring rubric uses universal definitions, not deal-specific criteria</div>
+<div class="check">Meeting-note template has clear field labels that require no interpretation</div>
+<div class="check">Red-flag tracker schema works for any management meeting, not just the example</div>
+<div class="check">Worked example is fully anonymized — no real names, companies, or identifiable details</div>
+<div class="check">A new contributor could duplicate the structure and complete it for a different meeting without extra context</div>
+</div>
+
+<h3>6D. Most Common Failure Modes</h3>
+<table>
+<tr><th>Failure Mode</th><th>What to Look For</th><th>How to Fix</th></tr>
+<tr><td>Missing sections</td><td>One or more of the 7 assessment domains is absent or has no meeting notes</td><td>Return to contributor; all 7 sections are required</td></tr>
+<tr><td>Score-note disconnect</td><td>A section scored 4-5 has "Weak" or "None" evidence ratings in the notes</td><td>Contributor must justify or revise the score</td></tr>
+<tr><td>Orphan red flags</td><td>Red-flag tracker entry has no corresponding meeting note or observation</td><td>Every red flag must trace to a specific meeting exchange</td></tr>
+<tr><td>Missing follow-ups</td><td>Meeting notes show "Required Follow-Up" but no matching tracker entry</td><td>Add missing items to the red-flag tracker</td></tr>
+<tr><td>Wrong recommendation</td><td>Recommendation does not match the scoring thresholds and red-flag conditions</td><td>Recalculate; apply the logic from Section 2D</td></tr>
+<tr><td>Incomplete anonymization</td><td>Real company names, individual names, or identifiable details present</td><td>Replace with codenames and role descriptors throughout</td></tr>
+<tr><td>Blank tracker fields</td><td>Red-flag entries missing severity, owner, deadline, or status</td><td>All 8 fields are required for every tracker entry</td></tr>
+</table>
+
+<footer>
+Built by <a href="https://github.com/pftperry">pftperry</a>. Open source — fork and reuse across management meetings and deal workflows.
+</footer>
+
+</div>
+</body>
+</html>
